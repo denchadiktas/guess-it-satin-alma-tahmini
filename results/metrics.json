@@ -1,0 +1,341 @@
+{
+  "egitim_tarihi": "2026-11-28",
+  "satir_sayisi": 12330,
+  "sinif_sayilari": {
+    "0": 10422,
+    "1": 1908
+  },
+  "bolmeler": {
+    "egitim": 8631,
+    "dogrulama": 1849,
+    "test": 1850
+  },
+  "bolme_satin_alma_oranlari": {
+    "egitim": 0.15479087011933726,
+    "dogrulama": 0.15467820443482963,
+    "test": 0.1545945945945946
+  },
+  "bolme_yontemi": "PageValues hariç aynı özellik vektörleri gruplanarak 20 tabakalı grubun 14/3/3 paylaştırılması",
+  "ayni_grup_kesisimi": {
+    "egitim_dogrulama": 0,
+    "egitim_test": 0,
+    "dogrulama_test": 0
+  },
+  "secili_model": "Rastgele orman | PageValues yok",
+  "esik": 0.15,
+  "maliyetler": {
+    "yanlis_pozitif": 1,
+    "yanlis_negatif": 5
+  },
+  "secim_olcutu": "PageValues olmadan doğrulama PR-AUC",
+  "validation": {
+    "Lojistik regresyon | PageValues yok": {
+      "roc_auc": 0.7339547848185084,
+      "pr_auc": 0.3111877014681189,
+      "brier": 0.11935496554536379,
+      "precision": 0.5333333333333333,
+      "recall": 0.027972027972027972,
+      "confusion_matrix": [
+        [
+          1556,
+          7
+        ],
+        [
+          278,
+          8
+        ]
+      ]
+    },
+    "Rastgele orman | PageValues yok": {
+      "roc_auc": 0.7682129131265407,
+      "pr_auc": 0.3569230950159495,
+      "brier": 0.11561363884846998,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_matrix": [
+        [
+          1563,
+          0
+        ],
+        [
+          286,
+          0
+        ]
+      ]
+    },
+    "Gradient boosting | PageValues yok": {
+      "roc_auc": 0.7602356057250491,
+      "pr_auc": 0.33374258874559226,
+      "brier": 0.11635063257803097,
+      "precision": 0.3333333333333333,
+      "recall": 0.03496503496503497,
+      "confusion_matrix": [
+        [
+          1543,
+          20
+        ],
+        [
+          276,
+          10
+        ]
+      ]
+    },
+    "Lojistik regresyon | PageValues var": {
+      "roc_auc": 0.9035117154119073,
+      "pr_auc": 0.6497146328390179,
+      "brier": 0.12644499046500138,
+      "precision": 0.5102974828375286,
+      "recall": 0.7797202797202797,
+      "confusion_matrix": [
+        [
+          1349,
+          214
+        ],
+        [
+          63,
+          223
+        ]
+      ]
+    },
+    "Rastgele orman | PageValues var": {
+      "roc_auc": 0.9198421540072212,
+      "pr_auc": 0.7481122397654385,
+      "brier": 0.07840685089256025,
+      "precision": 0.8869565217391304,
+      "recall": 0.35664335664335667,
+      "confusion_matrix": [
+        [
+          1550,
+          13
+        ],
+        [
+          184,
+          102
+        ]
+      ]
+    },
+    "Gradient boosting | PageValues var": {
+      "roc_auc": 0.9357990058565874,
+      "pr_auc": 0.7615209600607477,
+      "brier": 0.06741429741867562,
+      "precision": 0.7096774193548387,
+      "recall": 0.6153846153846154,
+      "confusion_matrix": [
+        [
+          1491,
+          72
+        ],
+        [
+          110,
+          176
+        ]
+      ]
+    },
+    "Üç değişkenli lojistik | temel": {
+      "roc_auc": 0.6961498194703568,
+      "pr_auc": 0.2835776491499047,
+      "brier": 0.12412502203088337,
+      "precision": 0.5,
+      "recall": 0.0034965034965034965,
+      "confusion_matrix": [
+        [
+          1562,
+          1
+        ],
+        [
+          285,
+          1
+        ]
+      ]
+    },
+    "Çoğunluk sınıfı | temel": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.15467820443482963,
+      "brier": 0.13075287020120316,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_matrix": [
+        [
+          1563,
+          0
+        ],
+        [
+          286,
+          0
+        ]
+      ]
+    }
+  },
+  "test": {
+    "Lojistik regresyon | PageValues yok": {
+      "roc_auc": 0.76237413481659,
+      "pr_auc": 0.359627876517391,
+      "brier": 0.11515790989021996,
+      "precision": 0.5,
+      "recall": 0.02097902097902098,
+      "confusion_matrix": [
+        [
+          1558,
+          6
+        ],
+        [
+          280,
+          6
+        ]
+      ]
+    },
+    "Rastgele orman | PageValues yok": {
+      "roc_auc": 0.7878199166562339,
+      "pr_auc": 0.43093882875896883,
+      "brier": 0.10924358230366234,
+      "precision": 0.28591160220994477,
+      "recall": 0.7237762237762237,
+      "confusion_matrix": [
+        [
+          1047,
+          517
+        ],
+        [
+          79,
+          207
+        ]
+      ]
+    },
+    "Gradient boosting | PageValues yok": {
+      "roc_auc": 0.780190876898038,
+      "pr_auc": 0.39020420215986124,
+      "brier": 0.11205763044370383,
+      "precision": 0.6071428571428571,
+      "recall": 0.05944055944055944,
+      "confusion_matrix": [
+        [
+          1553,
+          11
+        ],
+        [
+          269,
+          17
+        ]
+      ]
+    },
+    "Lojistik regresyon | PageValues var": {
+      "roc_auc": 0.9148744478028366,
+      "pr_auc": 0.6772453865348073,
+      "brier": 0.11161833820592641,
+      "precision": 0.5594059405940595,
+      "recall": 0.7902097902097902,
+      "confusion_matrix": [
+        [
+          1386,
+          178
+        ],
+        [
+          60,
+          226
+        ]
+      ]
+    },
+    "Rastgele orman | PageValues var": {
+      "roc_auc": 0.9245926707563535,
+      "pr_auc": 0.7559730665162513,
+      "brier": 0.0773043126612002,
+      "precision": 0.8585858585858586,
+      "recall": 0.2972027972027972,
+      "confusion_matrix": [
+        [
+          1550,
+          14
+        ],
+        [
+          201,
+          85
+        ]
+      ]
+    },
+    "Gradient boosting | PageValues var": {
+      "roc_auc": 0.939292964069179,
+      "pr_auc": 0.7585216859387061,
+      "brier": 0.06549713860136747,
+      "precision": 0.7739130434782608,
+      "recall": 0.6223776223776224,
+      "confusion_matrix": [
+        [
+          1512,
+          52
+        ],
+        [
+          108,
+          178
+        ]
+      ]
+    },
+    "Üç değişkenli lojistik | temel": {
+      "roc_auc": 0.7134152612093787,
+      "pr_auc": 0.3238033293470767,
+      "brier": 0.12210965337981933,
+      "precision": 0.75,
+      "recall": 0.01048951048951049,
+      "confusion_matrix": [
+        [
+          1563,
+          1
+        ],
+        [
+          283,
+          3
+        ]
+      ]
+    },
+    "Çoğunluk sınıfı | temel": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.1545945945945946,
+      "brier": 0.13069514444080912,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_matrix": [
+        [
+          1564,
+          0
+        ],
+        [
+          286,
+          0
+        ]
+      ]
+    }
+  },
+  "parametreler": {
+    "Lojistik regresyon | PageValues yok": {
+      "model__C": 1,
+      "model__class_weight": null
+    },
+    "Rastgele orman | PageValues yok": {
+      "model__class_weight": null,
+      "model__max_depth": 8,
+      "model__n_estimators": 100
+    },
+    "Gradient boosting | PageValues yok": {
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    },
+    "Lojistik regresyon | PageValues var": {
+      "model__C": 0.1,
+      "model__class_weight": "balanced"
+    },
+    "Rastgele orman | PageValues var": {
+      "model__class_weight": null,
+      "model__max_depth": 8,
+      "model__n_estimators": 100
+    },
+    "Gradient boosting | PageValues var": {
+      "model__max_depth": 3,
+      "model__n_estimators": 80
+    }
+  },
+  "kalibrasyon": {
+    "ham_brier_dogrulama": 0.11561363884846998,
+    "kalibre_brier_dogrulama": 0.11538584261262043,
+    "kalibrasyon_kullanildi": true,
+    "yontem": "sigmoid, eğitim verisinde 3 katlı çapraz doğrulama"
+  }
+}
